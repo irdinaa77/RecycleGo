@@ -1,4 +1,3 @@
-
 package com.example.recyclego;
 
 import android.content.Intent;

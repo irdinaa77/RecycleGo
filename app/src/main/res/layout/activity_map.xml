@@ -24,14 +24,15 @@
         android:hint="Search centre or material..."
         android:padding="12dp"
         android:singleLine="true"
-        android:inputType="text" />
+        android:inputType="text"
+        android:imeOptions="actionSearch"/>
 
     <FrameLayout
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1">
 
-        <fragment
+        <androidx.fragment.app.FragmentContainerView
             android:id="@+id/mapFragment"
             android:name="com.google.android.gms.maps.SupportMapFragment"
             android:layout_width="match_parent"
