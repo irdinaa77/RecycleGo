@@ -53,9 +53,10 @@ public class CentreDetailsActivity extends AppCompatActivity {
             imgCentre.setImageResource(imageResId);
         }
 
+
         btnGetDirections.setOnClickListener(view -> {
 
-            if (destinationAddress == null || destinationAddress.trim().isEmpty()) {
+            if (centreName == null || centreName.trim().isEmpty()) {
                 Toast.makeText(
                         this,
                         "Destination unavailable",
@@ -64,8 +65,14 @@ public class CentreDetailsActivity extends AppCompatActivity {
                 return;
             }
 
+            String destination = centreName;
+
+            if (centreLocation != null && !centreLocation.trim().isEmpty()) {
+                destination += ", " + centreLocation;
+            }
+
             String url = "https://www.google.com/maps/dir/?api=1"
-                    + "&destination=" + Uri.encode(destinationAddress)
+                    + "&destination=" + Uri.encode(destination)
                     + "&travelmode=driving";
 
             Intent intent = new Intent(
@@ -75,5 +82,6 @@ public class CentreDetailsActivity extends AppCompatActivity {
 
             startActivity(intent);
         });
+
     }
 }
