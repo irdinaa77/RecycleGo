@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F7F8F2">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- App Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="♻ RecycleGo"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#24452D"
+            android:paddingBottom="20dp" />
+
+        <!-- Welcome Message -->
+        <TextView
+            android:id="@+id/welcome"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Welcome to RecycleGo!\nSmall Actions, Big Impact."
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#24452D"
+            android:padding="12dp" />
+
+        <!-- Recycling Statistics -->
+        <TextView
+            android:id="@+id/stats"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Loading recycling summary..."
+            android:background="@drawable/primary"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:padding="24dp"
+            android:gravity="center" />
+
+        <!-- Find Recycling Centres -->
+        <Button
+            android:id="@+id/centres"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Find Recycling Centres"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/primary"
+            android:textColor="#FFFFFF"
+            android:textAllCaps="false"
+            android:minHeight="48dp" />
+
+        <!-- Add Recycling Record -->
+        <Button
+            android:id="@+id/add"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="＋ Log Recycling"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/primary"
+            android:textColor="#FFFFFF"
+            android:textAllCaps="false"
+            android:minHeight="48dp" />
+
+        <!-- Recycling History -->
+        <Button
+            android:id="@+id/history"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Recycling History"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/primary"
+            android:textColor="#FFFFFF"
+            android:textAllCaps="false"
+            android:minHeight="48dp" />
+
+        <!-- Reminders -->
+        <Button
+            android:id="@+id/reminders"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Recycling Reminders"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/primary"
+            android:textColor="#FFFFFF"
+            android:textAllCaps="false"
+            android:minHeight="48dp" />
+
+        <!-- Recycling Guide -->
+        <Button
+            android:id="@+id/guide"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Recycling Guide"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/primary"
+            android:textColor="#FFFFFF"
+            android:textAllCaps="false"
+            android:minHeight="48dp" />
+
+        <!-- Profile -->
+        <Button
+            android:id="@+id/profile"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="My Profile"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/primary"
+            android:textColor="#FFFFFF"
+            android:textAllCaps="false"
+            android:minHeight="48dp" />
+
+    </LinearLayout>
+
+</ScrollView>
