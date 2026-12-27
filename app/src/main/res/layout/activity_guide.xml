@@ -1,0 +1,71 @@
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:background="#F7F8F2">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Recycling guide"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#24452D"
+            android:paddingBottom="20dp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Paper — keep clean and dry"
+            android:background="@drawable/soft"
+            android:padding="18dp"
+            android:layout_marginBottom="10dp"
+            android:textSize="18sp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Plastic — rinse containers"
+            android:background="@drawable/soft"
+            android:padding="18dp"
+            android:layout_marginBottom="10dp"
+            android:textSize="18sp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Glass — check centre acceptance"
+            android:background="@drawable/soft"
+            android:padding="18dp"
+            android:layout_marginBottom="10dp"
+            android:textSize="18sp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Metal — empty cans"
+            android:background="@drawable/soft"
+            android:padding="18dp"
+            android:layout_marginBottom="10dp"
+            android:textSize="18sp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="E-waste — use designated collection points"
+            android:background="@drawable/soft"
+            android:padding="18dp"
+            android:layout_marginBottom="10dp"
+            android:textSize="18sp"/>
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/back"
+            android:text="Back"
+            android:background="@drawable/primary"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="8dp"
+            android:minHeight="48dp"
+            android:textAllCaps="false"/>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,76 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:background="#F7F8F2">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Set reminder"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#24452D"
+            android:paddingBottom="20dp"/>
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/title"
+            android:hint="Reminder title"
+            android:inputType="text"
+            android:padding="14dp"
+            android:background="@drawable/field"
+            android:layout_marginBottom="10dp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/selected"
+            android:textSize="17sp"
+            android:padding="12dp"
+            android:textColor="#24452D"/>
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/date"
+            android:text="Choose date"
+            android:background="@drawable/primary"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="8dp"
+            android:minHeight="48dp"
+            android:textAllCaps="false"/>
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/time"
+            android:text="Choose time"
+            android:background="@drawable/primary"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="8dp"
+            android:minHeight="48dp"
+            android:textAllCaps="false"/>
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/save"
+            android:text="Save reminder"
+            android:background="@drawable/primary"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="8dp"
+            android:minHeight="48dp"
+            android:textAllCaps="false"/>
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/back"
+            android:text="Back"
+            android:background="@drawable/primary"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="8dp"
+            android:minHeight="48dp"
+            android:textAllCaps="false"/>
+    </LinearLayout>
+</ScrollView>
