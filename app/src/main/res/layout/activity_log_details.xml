@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F8F2"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Page Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Recycling Record Details"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="#24452D"
+            android:paddingBottom="20dp" />
+
+        <!-- Recycling Photo -->
+        <ImageView
+            android:id="@+id/photo"
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:scaleType="centerCrop"
+            android:background="#E2EBDD"
+            android:src="@android:drawable/ic_menu_gallery"
+            android:contentDescription="Recycling item photo" />
+
+        <!-- Material -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Material Type"
+            android:textSize="14sp"
+            android:textColor="#667568"
+            android:paddingTop="20dp" />
+
+        <TextView
+            android:id="@+id/material"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Plastic"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#24452D"
+            android:paddingTop="5dp" />
+
+        <!-- Weight -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Recycling Weight"
+            android:textSize="14sp"
+            android:textColor="#667568"
+            android:paddingTop="18dp" />
+
+        <TextView
+            android:id="@+id/weight"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="2.5 kg"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#24452D"
+            android:paddingTop="5dp" />
+
+        <!-- Notes -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Notes"
+            android:textSize="14sp"
+            android:textColor="#667568"
+            android:paddingTop="18dp" />
+
+        <TextView
+            android:id="@+id/notes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No notes available."
+            android:textSize="16sp"
+            android:textColor="#24452D"
+            android:padding="12dp"
+            android:background="#FFFFFF"
+            android:minHeight="60dp" />
+
+        <!-- Edit Button -->
+        <Button
+            android:id="@+id/edit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Edit Record"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/primary"
+            android:layout_marginTop="25dp"
+            android:minHeight="48dp" />
+
+        <!-- Delete Button -->
+        <Button
+            android:id="@+id/delete"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Delete Record"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#A64B45"
+            android:layout_marginTop="10dp"
+            android:minHeight="48dp" />
+
+        <!-- Back Button -->
+        <Button
+            android:id="@+id/back"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Back"
+            android:textAllCaps="false"
+            android:textColor="#24452D"
+            android:layout_marginTop="10dp" />
+
+    </LinearLayout>
+
+</ScrollView>

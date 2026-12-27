@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F8F2"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Page Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add Recycling Record"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="#24452D"
+            android:paddingBottom="20dp" />
+
+        <!-- Material Category -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Material Category"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#24452D"
+            android:paddingBottom="8dp" />
+
+        <Spinner
+            android:id="@+id/material"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="#FFFFFF"
+            android:padding="8dp" />
+
+        <!-- Weight -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Recycling Weight (kg)"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#24452D"
+            android:paddingTop="20dp"
+            android:paddingBottom="8dp" />
+
+        <EditText
+            android:id="@+id/weight"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Enter weight in kg"
+            android:inputType="numberDecimal"
+            android:padding="12dp"
+            android:background="#FFFFFF" />
+
+        <!-- Camera Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Recycling Item Photo"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#24452D"
+            android:paddingTop="20dp"
+            android:paddingBottom="10dp" />
+
+        <ImageView
+            android:id="@+id/photo"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:background="#E2EBDD"
+            android:src="@android:drawable/ic_menu_camera"
+            android:scaleType="centerCrop"
+            android:contentDescription="Recycling item photo preview" />
+
+        <Button
+            android:id="@+id/camera"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Take Photo"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/primary"
+            android:layout_marginTop="10dp"
+            android:minHeight="48dp" />
+
+        <!-- Notes -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Additional Notes"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#24452D"
+            android:paddingTop="20dp"
+            android:paddingBottom="8dp" />
+
+        <EditText
+            android:id="@+id/notes"
+            android:layout_width="match_parent"
+            android:layout_height="110dp"
+            android:hint="Add notes about your recycling activity..."
+            android:gravity="top"
+            android:inputType="textMultiLine"
+            android:padding="12dp"
+            android:background="#FFFFFF" />
+
+        <!-- Save -->
+        <Button
+            android:id="@+id/save"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save Recycling Record"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/primary"
+            android:layout_marginTop="24dp"
+            android:minHeight="50dp" />
+
+        <!-- Back -->
+        <Button
+            android:id="@+id/back"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Back"
+            android:textAllCaps="false"
+            android:textColor="#24452D"
+            android:layout_marginTop="8dp" />
+
+    </LinearLayout>
+
+</ScrollView>
