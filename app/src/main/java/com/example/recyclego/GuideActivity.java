@@ -13,8 +13,6 @@ import android.widget.*;
 import android.location.Location;
 import com.google.firebase.auth.*;
 import com.google.firebase.database.*;
-import com.google.android.gms.maps.*;
-import com.google.android.gms.maps.model.*;
 import com.google.android.gms.location.*;
 import java.util.*;
 import java.text.*;
