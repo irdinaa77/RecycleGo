@@ -1,11 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
-    <!-- Internet for OpenStreetMap -->
+
     <uses-permission android:name="android.permission.INTERNET" />
-    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" /> <!-- GPS Location -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.CAMERA" />
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
 
     <application
         android:allowBackup="true"
@@ -17,42 +22,76 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.RecycleGo"
         tools:targetApi="31">
-        <activity
-            android:name=".GuideActivity"
-            android:exported="false" />
-        <activity
-            android:name=".AddReminderActivity"
-            android:exported="false" />
-        <activity
-            android:name=".ReminderActivity"
-            android:exported="false" /> <!-- Splash Screen -->
+
+        <!-- Splash Screen -->
         <activity
             android:name=".SplashActivity"
             android:exported="true">
+
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
-        </activity> <!-- Authentication -->
+
+        </activity>
+
+        <!-- Authentication -->
         <activity
             android:name=".LoginActivity"
             android:exported="false" />
+
         <activity
             android:name=".RegisterActivity"
             android:exported="false" />
+
+        <!-- Main Dashboard -->
         <activity
-            android:name=".ProfileActivity"
-            android:exported="false" /> <!-- Main Application -->
+            android:name=".HomeActivity"
+            android:exported="false" />
+
+        <!-- Camera and Recycling Records -->
+        <activity
+            android:name=".AddLogActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".HistoryActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".LogDetailsActivity"
+            android:exported="false" />
+
+        <!-- Map Module -->
         <activity
             android:name=".MainActivity"
-            android:exported="false" /> <!-- Map Module -->
+            android:exported="false" />
+
         <activity
             android:name=".MapActivity"
             android:exported="false" />
+
         <activity
             android:name=".CentreDetailsActivity"
             android:exported="false" />
+
+        <!-- Other Modules -->
+        <activity
+            android:name=".ReminderActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".AddReminderActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".GuideActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ProfileActivity"
+            android:exported="false" />
+
     </application>
 
 </manifest>
